@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sample</title>
+    <link rel="stylesheet" href="../CSS/sample.css">   
+</head>
+<body>
+    <h1>Hello shaik ismail  , Good morning....</h1>
+    <p>Lorem ipsum dolor sit,  eum quod vero, id obcaecati ab </p>
+    <a href="https://www.python.org/">python</a>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkKmqIJxtzXnCsbnnBWqZhXQyfBQP167k-A&s" alt="prabhas">
+    <ol>
+    <li>Item One</li>
+    <li>Item Two</li>
+    </ol>
+    <ul>
+        <li>shaik</li>
+        <li>ismail</li>
+    </ul>
+    <table>
+        <tr>
+            <th>r_number</th>
+            <th>name</th>
+            <th>age</th>
+        </tr>
+        <tr>
+            <td>31</td>
+            <td>shaik</td>
+            <td>26</td>
+        </tr>
+        <tr>
+            <td>32</td>
+            <td>ismail</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>33</td>
+            <td>sai</td>
+            <td>27</td>
+        </tr>
+        <tr>
+            <td>34</td>
+            <td>somu</td>
+            <td>28</td>
+        </tr>
+    </table>
+    <script>
+        let emp = ['shaik', 'ismail', 'somu', 'basha', 'hanumanth'];
+        emp.push("satya")
+        emp.pop()
+        emp.unshift("satya")
+        emp.shift()
+        document.writeln(emp.indexOf("ismail"))
+        emp.forEach(num => console.log(num));
+        for(i=0; i<emp.length; i++){
+            document.writeln(emp[i] + "<br/>");
+        }
+    </script>
+    <script>
+        let emp1 = {
+            s_no:123,
+            name: 'ismail',
+            age:26,
+            address:'banglore'
+        }
+        console.log(emp1);
+        document.writeln(emp1.s_no+ " " +emp1.name+ " " +emp1.age+ " " +emp1.address);
+        
+    </script>
+
+    <script>
+        function emp2(emp_id,emp_name,emp_age,emp_address,emp_salary){
+            this.emp_id = emp_id;
+            this.emp_name = emp_name;
+            this.emp_age = emp_age;
+            this.emp_address = emp_address;
+            this.emp_salary = emp_salary
+        }
+        let e1 = new emp2(234, 'ismail shaik', 26, 'banglore', 50000);
+        let e2 = new emp2(235, 'somu', 27, 'tirupati', 60000);
+        document.writeln(e1.emp_id + ' ' +
+                         e1.emp_name + ' ' +
+                         e1.emp_age + ' ' + 
+                         e1.emp_address + ' ' + 
+                         e1.emp_salary);
+        console.log(Object.entries(e1));
+        console.log(Object.keys(e1));
+        console.log(Object.values(e1));
+       
+    </script>
+    <script>
+        let array = ['a','b','c']
+        array.forEach((Element)=>{
+            console.log(Element);
+        })
+    </script>
+    <!-- for loop -->
+    <!-- <script>
+        for (i=1;i<=5;i++){
+            console.log(i);
+        }
+    </script> -->
+    <!-- while -->
+    <!-- <script>
+        let i =1 ;
+        while (i<=5){
+            console.log(i);
+            i++;
+        }
+    </script> -->
+    <!-- do while -->
+    <script>
+        let i=1;
+        do {
+            console.log(i);
+            i++;
+        } while(i<=5)   
+    </script>
+
+    <script>
+        let today = new Date();
+        console.log(today);
+        let d = new Date("2025-12-23");
+        console.log(d);
+        let date = new Date(2026, 0, 1)
+        console.log(date);
+        let s = "hi shaik ismail "
+        let res = s.repeat(5);
+        document.writeln(res);
+        console.log(res);
+        var r = s.charCodeAt(0);
+        console.log(r);
+        
+    </script>
+
+    <script src="../JS/first.js"></script>
+
+   
+
+    
+</body>
+</html>
